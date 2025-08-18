@@ -32,6 +32,29 @@ namespace MyApp
             {
                 Console.WriteLine("Menor que zero");
             }
+
+            //Exercício 2 
+            int idade1 = 0;
+            int idade2 = 0;
+
+            Console.WriteLine("Diga a idade do primeiro aluno: ");
+            idade1 = int.Parse(Console.ReadLine());
+            Console.WriteLine("Diga a idade do segundo aluno: ");
+            idade2 = int.Parse(Console.ReadLine());
+
+            if (idade1 > idade2)
+            {
+                Console.WriteLine("o primeiro aluno que tem " + idade1 + " é mais velho que o segundo aluno de idade " + idade2);
+            }
+            else if (idade2 > idade1)
+            {
+                Console.WriteLine("o segundo aluno que tem " + idade2 + " é mais velho que o primeiro aluno de idade " + idade1);
+            }
+            else if (idade1 == idade2)
+            {
+                Console.WriteLine("Eles tem a mesma idade");
+            }
+
         }
     }
 }
